@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Training artifacts (large files)
+checkpoints/
+runs/
+
+# Context (internal LLM notes)
+.context/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
